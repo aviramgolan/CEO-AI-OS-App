@@ -1,0 +1,4 @@
+# Local probe output may contain IPs, MAC addresses and serials. Never commit.
+ag-climate/poc/results/
+*.local.json
+.env
